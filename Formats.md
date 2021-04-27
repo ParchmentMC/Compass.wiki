@@ -60,7 +60,7 @@ Format:
 
 Examples:
 > ```
-> obf method com/example/ExampleClass1 &lt;init> ([I)V
+> obf method com/example/ExampleClass1 <init> ([I)V
 > ```
 > ```
 > obf method ExampleUtil$Inner main ([Ljava/lang/String;)V
@@ -84,7 +84,7 @@ Format:
 
 Examples:
 > ```
-> obf param com/example/ExampleClass1 &lt;init> ([I)V 0 porque
+> obf param com/example/ExampleClass1 <init> ([I)V 0 porque
 > ```
 > ```
 > obf param ExampleUtil$Inner main ([Ljava/lang/String;)V 0 test
