@@ -54,6 +54,6 @@ Then, run the `createStagingFromInputs` task to generate the staging data from t
 
 ## Maven Publishing
 
-Run the `publishDatedExportPublicationToProjectLocalRepository` to publish the Maven export, to the project local repository (which is the `repo` folder under the repository root). The current maven coordinates is <code>org.parchmentmc.mappings:<em>{mc version}</em>:<em>{date time in yyyyMMdd-HHmmss}</em>[:<em>classifier</em>]@json</code>. The no-classifier version uses Official/Mojmap names, the `obf` classifier uses Obfuscated names, and the `srg` classifier uses SRG names.
+Run the `publishDatedExportPublicationToProjectLocalRepository` to publish the Maven export, to the project local repository (which is the `repo` folder under the repository root). The current maven coordinates is <code>org.parchmentmc.mappings:<em>{mc version}</em>:<em>{date time in yyyyMMdd-HHmmss}</em>[:<em>classifier</em>]@json</code>. The no-classifier version uses Official/Mojmap names and the `srg` classifier uses SRG names.
 
 The exported files only export entries (package, class, field, method, parameter) which has an associated javadoc (or in the case of parameter, either a name or javadoc). The data within the repository is not stripped like the exports.
