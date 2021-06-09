@@ -1,5 +1,4 @@
-
-> **The following format is designed for quick debugging of the software.** This format may change or be removed at any time.
+The following format is the **simple input file format** (also known as the *simple input format*), a simple text-based format for entering mapping data in the form of input files.
 
 Each line is trimmed of leading and trailing whitespace before being parsed.
 
