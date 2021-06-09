@@ -36,6 +36,8 @@ Tasks
 
  - `combineInputData` - Combines the current production mapping data with the input files in the inputs directory to produce the modified staging data.
 
+ - `clearStaging` - Clears the staging data directory.
+
 In addition, Compass adds tasks for each registered [[intermediate provider|Environment#Intermediate Formats]]:
 
  - <code>generate<em>{Provider}</em>Export</code> - Generates an export file based on the production mapping data and the intermediate format provided by the _{provider}_ intermediate provider.
