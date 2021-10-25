@@ -1,6 +1,7 @@
 # Compass
 > Compass is a gradle plugin to manage parameter mappings and javadocs based on Mojang mappings in a repository.
 
+> **Note from the developer:** This wiki should be considered as outdated for now. I plan to write more documentation for this at some point, but for now the code and the javadocs written there should be one's main reference.
 
 ## Current Progress
 
