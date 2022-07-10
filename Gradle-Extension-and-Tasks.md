@@ -5,7 +5,7 @@ Extension
 
 The `compass` extension (through the `CompassExtension` class) provides ways to customize what version is used and where the mapping data is stored.
 
- - **`manifestURL`** (`Property<String>`, defaults to `https://launchermeta.mojang.com/mc/game/version_manifest_v2.json`)
+ - **`manifestURL`** (`Property<String>`, defaults to `https://piston-meta.mojang.com/mc/game/version_manifest_v2.json`)
 
    The URL of the launcher version manifest file.
 
